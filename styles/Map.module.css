@@ -1,0 +1,53 @@
+/* Container for the embedded map.  It uses relative positioning so
+   the custom marker can be absolutely positioned within it. */
+.mapWrapper {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  margin-top: 80px;
+}
+
+/* Custom marker overlay.  Centre the icon both horizontally and
+   vertically, then adjust it upwards slightly so the tip points
+   directly at the location. */
+/* Informative overlay for the map.  It appears in the bottom
+   left corner of the map, with a semi‑transparent backdrop. */
+.mapInfo {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  background-color: rgba(249, 245, 240, 0.9);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  max-width: 300px;
+  font-family: 'Century Gothic', 'Arial', sans-serif;
+  color: #595757;
+}
+
+.mapInfo h3 {
+  margin: 0 0 0.5rem;
+  font-family: 'The Seasons', serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.mapInfo p {
+  margin: 0 0 0.75rem;
+  line-height: 1.4;
+}
+
+.directionsButton {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #ED9C53;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.directionsButton:hover {
+  background-color: #d78a47;
+}

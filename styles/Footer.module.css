@@ -1,0 +1,61 @@
+/* Footer styling inspired by the client’s colour palette.  A light
+   background complements the rest of the site, while links adopt
+   the warm gold accent used throughout. */
+.footer {
+  background-color: #F9F5F0; /* cream tone from palette */
+  color: #595757; /* dark grey for readability */
+  padding: 2rem 1rem;
+  font-family: 'Century Gothic', 'Arial', sans-serif;
+}
+
+.columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.column {
+  flex: 1 1 250px;
+  min-width: 200px;
+}
+
+.column h4 {
+  margin: 0 0 0.5rem;
+  font-family: 'The Seasons', serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.column p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.column li {
+  margin-bottom: 0.5rem;
+}
+
+.column a {
+  color: #ED9C53; /* warm gold accent */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #000000;
+}
+
+.bottomBar {
+  text-align: center;
+  font-size: 0.875rem;
+  border-top: 1px solid #E0D9D1;
+  padding-top: 1rem;
+}
